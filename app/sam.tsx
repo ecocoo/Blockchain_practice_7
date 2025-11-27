@@ -94,7 +94,7 @@ export default function UniTokenComponent() {
 
       <div>
         <p>Test address:</p>
-        <p>0x12c280eE47dDf0372B86E29a7065880108895fe7</p>
+        <p>0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984</p>
       </div>
     </div>
   );
